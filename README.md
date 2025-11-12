@@ -1,1 +1,3 @@
-# simple-snake-game-223605-223659
+# Project Repository
+
+This is the initial README file for the project.
